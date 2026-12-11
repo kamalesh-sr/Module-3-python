@@ -14,3 +14,13 @@ To write a Python program that checks if the element 'n' and the element 8 exist
 x = ('p', 'y', 't', 'h', 'o', 'n', 3, 8, 10)
 print('n' in x)
 print(8 in x)
+```
+
+## Output
+```text
+True
+True
+```
+
+## Result
+Thus, the Python program to check whether the elements `'n'` and `8` exist within a given tuple using the `in` operator was written, executed, and verified successfully.
